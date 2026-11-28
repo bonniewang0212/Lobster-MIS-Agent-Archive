@@ -1,0 +1,46 @@
+第 2 個，共 6,867 個
+step2
+收件匣
+
+	
+下午4:24 (2 分鐘前)
+	
+	
+寄給 我
+cd ~/openclaw-portfolio
+nano .gitignore
+
+
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials/
+*.pem
+*.key
+
+# Private information
+USER.md
+case_memory.json
+status.txt
+
+# Runtime files
+logs/
+*.log
+.openclaw/
+*.sqlite*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated reports
+reports/*
+!reports/sample_report.md
+
+# IDE
+.vscode/
+.idea/

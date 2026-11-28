@@ -1,0 +1,2 @@
+# Run Lobster MIS Agent every day at 08:15
+15 8 * * * cd /path/to/Lobster-MIS-Agent && /usr/bin/python main.py
